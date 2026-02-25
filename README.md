@@ -1,16 +1,33 @@
-# React + Vite
+# ⚙️ Setup Instructions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ This project uses the OMDB API.
+ 
+ To run it locally, you need to provide your own API key.
 
-Currently, two official plugins are available:
+## 1️⃣ Get your API key
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Create a free API key at:
+- https://www.omdbapi.com/apikey.aspx
 
-## React Compiler
+## 2️⃣ Create a .env file
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+In the root of the project, create a file named:
+- .env
 
-## Expanding the ESLint configuration
+## 3️⃣ Add your API key
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+If you are using Vite:
+
+- VITE_OMDB_KEY=your_api_key_here
+
+If you are using Create React App:
+
+- REACT_APP_OMDB_KEY=your_api_key_here
+
+## Install dependencies
+- npm install
+## 5️⃣ Run the project
+npm run dev
+
+(or npm start if using Create React App)
+
