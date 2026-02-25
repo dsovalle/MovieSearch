@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+}
+
+body {
+  background-color: #331c18;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+}
+
+.loading {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  overflow: hidden;
+}
+
+.content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: var(--img);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  z-index: -1;
+  filter: blur(10px) brightness(0.8);
+}
+
+.content > h2 {
+  /* Solo el H2 se mueve al centro */
+  align-self: center;
+
+  margin-bottom: 10px;
+  margin-top: 5px;
+}
+
+.content > input {
+  width: 300px;
+  height: 20px;
+  align-self: center;
+  border-radius: 10px;
+  border: 0px;
+  padding-left: 10px;
+  margin-bottom: 20px;
+}
+
+.content > button {
+  width: 100px;
+  height: 26px;
+  border-radius: 20px;
+  align-self: center;
+  border: 0;
+  cursor: pointer;
+  background-color: #b6babb;
+  font-weight: 600;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 39px;
+  grid-row-gap: 0px;
+  align-items: center;
+  justify-items: center;
+  width: 698px;
+  padding-top: 26px;
+}
+
+.media {
+  grid-area: 1 / 1 / 2 / 2;
+}
+
+.info {
+  grid-area: 1 / 2 / 2 / 3;
+}
+
+.Gender {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.Gender > h4 {
+  color: black;
+  background-color: #b6babb;
+  border-radius: 30px;
+  font-weight: 200;
+  height: 30px;
+  text-align: center;
+  padding: 10px 7px 0 7px;
+  margin-bottom: 40px;
+}
+
+.movieDetails {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+span {
+  font-size: 13px;
+  padding: 0;
+}
+
+.info > p {
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 767px) {
+
+  .content > h2 {
+    margin-bottom: 7px;
+    margin-top: 2px;
+  }
+
+  .content > input {
+    margin-bottom: 10px;
+}
+
+  .card {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    grid-column-gap: 0px;
+    width: 350px;
+    height: 508px;
+    padding-top: 5px;
+  }
+
+  .media > img {
+    width: 200px;
+    height: 260px;
+  }
+  
+  .info {
+    grid-area: 2 / 1 / 3 / 2;
+  }
+
+  .Gender {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.Gender > h4 {
+  color: black;
+  background-color: #b6babb;
+  border-radius: 30px;
+  font-weight: 200;
+  height: 30px;
+  text-align: center;
+  padding: 10px 7px 0 7px;
+  margin-bottom: 10px;
+}
+
+}
